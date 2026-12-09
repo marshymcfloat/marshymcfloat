@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I’m Daniel Canoy</h1>
 
 <p align="center">
-  I am a <strong>Junior Full Stack Developer</strong> based in the Philippines, focused on building scalable, maintainable, and user-centered web applications. I specialize in end-to-end solutions using <strong>Next.js, PostgreSQL, and Prisma</strong>.
+  I am a <strong>Full Stack Developer</strong> based in the Philippines, focused on building scalable, maintainable, and user-centered web applications. I specialize in end-to-end solutions using <strong>Next.js, PostgreSQL, and Prisma</strong>.
 </p>
 
 <table width="100%">
